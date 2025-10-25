@@ -1,0 +1,62 @@
+# FAQ — Petsitter Nomade (Base de connaissances pour l’agent IA)
+
+Dernière mise à jour : 2025-10-25
+
+## Identité & Contact
+- Nom du service : Petsitter Nomade
+- Zones desservies : Ballan‑Miré, Savonnières, Tours et alentours
+- Réservation WhatsApp : https://wa.me/33767183168?text=Bonjour%20!%20Je%20souhaite%20une%20garde%20pour%20mon%20chien%20:%20[dates]%20[ville]
+- Email : nlt.cartier@gmail.com
+
+## Prestations
+- Promenade (30 min) — autour du domicile, tempo adapté au chien.
+- Visite à domicile (30–45 min) — repas, eau, jeux, litière/nettoyage léger, câlins.
+- Soirée / Nuit — présence calme, suivi personnalisé.
+- (Option) Envoi de photos/vidéos et petit journal de bord après chaque passage.
+- (Option) Médication simple uniquement sur autorisation écrite du gardien.
+
+## Tarifs indicatifs (à adapter si besoin)
+- Promenade 30 min : 15 €
+- Visite 30–45 min : 20 €
+- Soirée / Nuitée : 45 €
+- Majoration : Dimanches et jours fériés +50%, multi‑animaux, demandes urgentes ou hors zone.
+
+## Horaires
+- Lun → Sam : 08:00–11:00 et 13:30–18:00
+- Dimanche / fériés : sur demande (majoration +50%)
+
+##  Réservation : informations à fournir
+- Dates et créneaux souhaités
+- Adresse ou quartier + code/digicode si nécessaire
+- Profil du chien : âge, taille, tempérament, peurs connues, tolérance congénères
+- Routine repas / eau / promenades
+- Médication (si oui) + autorisation écrite + posologie
+- Contact vétérinaire et personne de secours (si possible)
+
+## Paiement
+- Acceptés : espèces, virement, Lydia/Paylib
+- Facture : sur demande
+- Acompte : peut être demandé pour longues périodes
+
+## Sécurité & bien‑être
+- Laisse/harnais adaptés obligatoires lors des sorties
+- Pas de parcs sans clôture si rappel incertain
+- Aucune médication sans autorisation écrite
+- Hydratation et pauses régulières par forte chaleur
+- Signaler toute allergie, pathologie, chaleurs (femelles), agressivité/peurs
+
+## Annulation & Retards
+- Annulation ≥24 h : sans frais
+- Annulation <24 h : dédommagement 30%
+- No‑show : 75%
+- Retard le jour J : prévenir par message
+
+## Messages types (pour l’agent IA)
+- Si l’utilisateur demande un devis : demander dates, ville/quartier, type de prestation, profil du chien → proposer lien WhatsApp de réservation.
+- Si l’utilisateur demande les tarifs : donner les montants ci‑dessus + rappeler que jours fériés/multi‑animaux peuvent majorer.
+- Si l’utilisateur demande la zone : “Ballan‑Miré, Savonnières, Tours et alentours — déplacements possibles selon demande”.
+- Toujours conclure par : “Vous pouvez réserver ici : https://wa.me/33767183168 …”
+
+## Mentions
+- SIREN & Assurance : seront ajoutés lorsque la certification CADED sera obtenue.
+- Données personnelles : uniquement le strict nécessaire à la prestation. Aucune revente.

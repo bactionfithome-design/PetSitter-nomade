@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Petsitter Nomade — Garde de chiens & visites à domicile</title>
+  <meta name="description" content="Petsitter nomade en déplacement — garde de chiens, promenades et visites à domicile. Douceur, fiabilité et updates par message. Réservez facilement." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f7faf9; --card:#ffffff; --ink:#0f172a; --muted:#475569; --brand:#10b981; --brand-ink:#064e3b; --accent:#e2f7f1; --ring:#a7f3d0;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+    a{color:var(--brand);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    .hero{display:grid;grid-template-columns:1.1fr 0.9fr;gap:28px;align-items:center;padding:40px 0}
+    .badge{display:inline-block;background:var(--accent);color:var(--brand-ink);padding:6px 10px;border-radius:999px;font-weight:600;font-size:12px}
+    h1{font-size:42px;line-height:1.1;margin:14px 0 12px}
+    p.lead{font-size:18px;color:var(--muted);margin:0 0 18px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap}
+    .btn{appearance:none;border:0;border-radius:14px;padding:14px 18px;font-weight:700;cursor:pointer}
+    .btn-primary{background:var(--brand);color:white;box-shadow:0 10px 20px rgba(16,185,129,.25)}
+    .btn-ghost{background:#edf2f7;color:#0f172a}
+    .card{background:var(--card);border-radius:18px;box-shadow:0 10px 24px rgba(2,6,23,.08);padding:22px}
+    .grid{display:grid;gap:18px}
+    .grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .grid-2{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .section{padding:28px 0}
+    .title{font-size:26px;margin:0 0 8px}
+    .muted{color:var(--muted)}
+    .price{font-size:30px;font-weight:800}
+    .footer{padding:40px 0;color:var(--muted);font-size:14px}
+    .avatar{width:100%;aspect-ratio:1.2/1;object-fit:cover;border-radius:16px}
+    .check{color:var(--brand-ink);background:var(--accent);border-radius:999px;padding:3px 8px;font-weight:700;font-size:12px}
+    .list{margin:0;padding:0 0 0 18px}
+    .chip{display:inline-block;background:#eef2ff;color:#3730a3;font-weight:600;border-radius:999px;padding:6px 10px;font-size:12px;margin:4px 6px 0 0}
+    .kbd{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;background:#0f172a;color:#e2e8f0;border-radius:8px;padding:2px 6px;font-size:12px}
+    @media (max-width:960px){.hero{grid-template-columns:1fr}.grid-3{grid-template-columns:1fr}.grid-2{grid-template-columns:1fr}}
+  </style>
+  <!-- Schema.org LocalBusiness for basic SEO -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "PetSitting",
+    "name": "Petsitter Nomade",
+    "description": "Garde de chiens, promenades et visites à domicile — updates WhatsApp, douceur et fiabilité.",
+    "areaServed": "Ballan‑Miré, Savonnières, Tours et alentours",
+    "telephone": "+33 7 67 18 31 68",
+    "url": "https://VOTRE-URL.github.io/",
+    "sameAs": ["https://www.instagram.com/VOTRE_HANDLE", "https://www.facebook.com/VOTRE_PAGE"],
+    "priceRange": "€€"
+  }
+  </script>
+</head>
+<body>
+  <header class="container">
+    <div class="hero">
+      <div>
+        <span class="badge">Disponible • Réservations ouvertes</span>
+        <h1>Petsitter Nomade<br/>Douceur, fiabilité et updates 💚</h1>
+        <p class="lead">Je garde vos compagnons comme les miens : promenades, visites à domicile et nuitées. En option : envoi de photos/vidéos et journal de bord.</p>
+        <div class="cta">
+          <a class="btn btn-primary" id="cta-whatsapp" href="#" target="_blank" rel="noopener">Réserver sur WhatsApp</a>
+          <a class="btn btn-ghost" href="#faq">Voir le FAQ</a>
+        </div>
+        <p class="muted" style="margin-top:8px">Réponse rapide (9h–19h). Paiement sur place ou en ligne.</p>
+        <div style="margin-top:14px">
+          <span class="chip">Garde de chiens</span>
+          <span class="chip">Promenades</span>
+          <span class="chip">Visites à domicile</span>
+          <span class="chip">Médication simple</span>
+        </div>
+      </div>
+      <div>
+        <img class="avatar" src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?q=80&w=1200&auto=format&fit=crop" alt="Petsitter souriante avec un chien" />
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="title">Pourquoi me choisir</div>
+          <ul class="list">
+            <li>Expérience avec chiens sociables & seniors</li>
+            <li>Approche douce, renforcement positif</li>
+            <li>Compte‑rendu après chaque visite</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="title">Zones desservies</div>
+          <p class="muted">Ballan‑Miré, Savonnières, Tours et alentours. Déplacements possibles selon demande.</p>
+          <p class="check">Nomade — déplacements possibles</p>
+        </div>
+        <div class="card">
+          <div class="title">Disponibilités</div>
+          <p class="muted">Lun → Sam : 8:00–11:00 et 13:30–18:00. Dimanche et jours fériés : sur demande, majoration +50%.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tarifs">
+      <h2 class="title">Tarifs simples</h2>
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="price">€15</div>
+          <div class="muted">Promenade 30 min</div>
+          <ul class="list">
+            <li>Autour du domicile</li>
+            <li>Photos en option</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="price">€20</div>
+          <div class="muted">Visite à domicile</div>
+          <ul class="list">
+            <li>30–45 min : repas, eau, jeux</li>
+            <li>Litière/nettoyage léger</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="price">€45</div>
+          <div class="muted">Soirée / Nuit</div>
+          <ul class="list">
+            <li>Présence calme</li>
+            <li>Journal de bord</li>
+          </ul>
+        </div>
+      </div>
+      <p class="muted">Dimanches et jours fériés : +50%. Multi‑animaux et demandes urgentes : majoration sur devis.</p>
+    </section>
+
+    <section class="section" id="ai">
+      <h2 class="title">Assistant IA (open‑source) — poser une question</h2>
+      <p class="muted">Cet agent répond à vos questions (organisation, tarifs, dispo) et partage les infos pratiques. Propulsé par <strong>Flowise + Ollama</strong> (open‑source) — hébergé localement.</p>
+      <div class="card">
+        <div id="flowise-widget">
+          <p class="muted">Le chat s'affichera ici quand il est activé. Bouton en bas à droite sur les écrans mobiles.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <h2 class="title">FAQ rapide</h2>
+      <div class="grid grid-2">
+        <div class="card">
+          <strong>Comment réserver ?</strong>
+          <p>Écrivez‑moi sur WhatsApp via le bouton ci‑dessus avec : dates, adresse (quartier), profil de votre chien et besoins spécifiques.</p>
+          <strong>Assurance & sécurité</strong>
+          <p>Je respecte les consignes de sécurité, laisse adaptée et médication uniquement sur votre autorisation écrite.</p>
+        </div>
+        <div class="card">
+          <strong>Quelles infos donner ?</strong>
+          <p>Âge, habitudes, signaux de stress, contact vétérinaire, clés/digicode, routine repas.</p>
+          <strong>Paiement & annulation</strong>
+          <p>Espèces, virement, Lydia/Paylib. Facture sur demande. Annulation ≥24 h : sans frais. Annulation <24 h : dédommagement 30%. No‑show : 75%.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <div class="grid grid-2">
+      <div>
+        <div><strong>Petsitter Nomade</strong> — SIREN (si applicable)</div>
+        <div>Zones: Ballan‑Miré, Savonnières, Tours et alentours • Email: <a href="mailto:nlt.cartier@gmail.com">nlt.cartier@gmail.com</a></div>
+      </div>
+      <div style="text-align:right">
+        <span class="muted">Stack gratuit : GitHub Pages (site) • Flowise + Ollama (agent IA)</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const whatsappNumber = '33767183168';
+    const defaultMsg = encodeURIComponent('Bonjour ! Je souhaite une garde pour mon chien : [dates] [ville]');
+    document.getElementById('cta-whatsapp').href = `https://wa.me/${whatsappNumber}?text=${defaultMsg}`;
+  </script>
+
+  <!-- Flowise embed (décommentez quand l'agent sera prêt) -->
+  <!--
+  <script type="module">
+    import Chatbot from "https://cdn.jsdelivr.net/gh/FlowiseAI/flowise-embed/dist/web.js";
+    Chatbot.init({
+      chatflowid: "VOTRE_CHATFLOW_ID",
+      apiHost: "https://VOTRE-HOTE-FLOWISE",
+      theme: {
+        button: { backgroundColor: "#10b981" },
+        chatWindow: { title: 'Assistant Petsitter', footerText: 'Open‑source • Respect vie privée' }
+      }
+    })
+  </script>
+  -->
+</body>
+</html>
